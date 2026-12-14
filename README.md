@@ -8,18 +8,48 @@
 
 <br/>
 
-### About
+### 📂 About: `Kashaf_v2.0`
 
-Hi, I'm **Sayyed Kashaf Zulfikar Ali** — a **2nd Year BSc Data Science student** based in **Mumbai** and an **Aspiring Data Scientist**.
+Hi, I'm **Sayyed Kashaf Zulfikar Ali**, a Mumbai-based **BSc Data Science student (Year 2)** and an **aspiring data scientist** who is still training and proud of it. 🔄
 
-- **Education:** 2nd Year BSc Data Science Student
-- **Focus:** Data Science
-- **Location:** Mumbai
-- **Experience:** None
+| 🏷️ Feature | 📊 Value |
+|---|---|
+| 🎓 **Education** | BSc Data Science, Year 2 |
+| 🔭 **Focus** | Data Science |
+| 📍 **Location** | Mumbai, India |
+| 💼 **Experience** | 0 rows so far, collecting the first ones |
+| 🕳️ **Missing values** | Real-world experience (working on it) |
+| ⭐ **Best feature** | Never stops asking *"but why?"* |
+| 🎯 **Goal** | Turn raw data into decisions that matter |
+| 🤝 **Open to** | Internships, collabs & good questions |
+
+> *Not a finished model, just a work in progress logging every epoch here.* ☕
 
 ---
 
-### Connect
+<h2 align="center">📊 GitHub Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/sayyedkashaf/sayyedkashaf/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/sayyedkashaf/sayyedkashaf/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/sayyedkashaf/sayyedkashaf/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
+</p>
+
+---
+
+### 📫 Connect
 
 - **Portfolio:** [sayyedkashaf.github.io/kashaf-portfolio](https://sayyedkashaf.github.io/kashaf-portfolio/)
 - **GitHub:** [github.com/sayyedkashaf](https://github.com/sayyedkashaf/)
